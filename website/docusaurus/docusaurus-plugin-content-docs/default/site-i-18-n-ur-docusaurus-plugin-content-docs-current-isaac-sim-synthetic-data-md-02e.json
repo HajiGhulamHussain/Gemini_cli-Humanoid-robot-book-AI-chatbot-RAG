@@ -1,0 +1,24 @@
+{
+  "id": "isaac-sim-synthetic-data",
+  "title": "Chapter 3: NVIDIA Isaac Sim aur Synthetic Data",
+  "description": "AI aur robotics ke tezi se badalte hue manzarname mein, wasee, mukhtalif, aur bilkul sahih annotated datasets ki talab na qabil-e-taskeen hai. Taham, haqeeqi dunya ka data ikattha karna aur label karna aksar nihayat mehanga, waqt talab, aur hifazati masail se bhara hota hai, bilkhusus pechidah robotic systems ke liye. Is challenge ne photorealistic simulation aur synthetic data generation ko lazmi auzaar ke tor par ubhara hai. NVIDIA Isaac Sim, jo Omniverse platform par bana hai, is inqilab mein sab se aage hai, jo AI models ko aik mehfuz, qabil-e-pemaish, aur qabil-e-takraar virtual dunya mein banane, test karne, aur train karne ke liye aik mazboot mahol faraham karta hai.",
+  "source": "@site/i18n/ur/docusaurus-plugin-content-docs/current/isaac-sim-synthetic-data.md",
+  "sourceDirName": ".",
+  "slug": "/isaac-sim-synthetic-data",
+  "permalink": "/ur/docs/isaac-sim-synthetic-data",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/isaac-sim-synthetic-data.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Physical AI & Embodied Intelligence",
+    "permalink": "/ur/docs/physical-ai-intro/"
+  },
+  "next": {
+    "title": "Chapter 2: ROS 2 – Robotic Nervous System",
+    "permalink": "/ur/docs/ros2-middleware"
+  }
+}

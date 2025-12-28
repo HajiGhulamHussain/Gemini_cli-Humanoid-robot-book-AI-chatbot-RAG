@@ -1,0 +1,20 @@
+{
+  "id": "vision-language-action",
+  "title": "Vision-Language-Action (VLA) Insani Numaa Robotics Mein",
+  "description": "Yeh chapter Vision, Language, aur Action (VLA) ke insani numaa robotics ke shobay mein dilchasp taqatul ko gehrai se dekhta hai. Jesa ke robots zyada pechidah hote ja rahe hain, un ki salahiyat ke woh pechidah insani commands ko samjhen, بصری maloomat ko tafseer karein, aur haqeeqi dunya mein zeheen ikdamat ko anjam dein, yeh nihayat ahem hai. Yahan, students seekhenge ke kis tarah Large Language Models (LLMs) ko cognitive planning ke liye, voice recognition ko fitri insan-robot mutasir amal ke liye, aur advanced perception systems ko insani numaa robots ko sahaj tareeqe se control karne ke liye mudgham kiya ja sakta hai. Hum bunyadi modules ko samjhenge, aawazi commands ko qabil-e-amal robot instructions mein tabdeel karne se le kar multi-modal perception pipelines taraqqi dene tak, aur aik capstone project ke sath ikhtitam karein ge jo VLA usoolon ke zariye khudkar insani numaa control ka muzahira karega.",
+  "source": "@site/i18n/ur/docusaurus-plugin-content-docs/current/vision-language-action.md",
+  "sourceDirName": ".",
+  "slug": "/vision-language-action",
+  "permalink": "/ur/docs/vision-language-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/vision-language-action.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2: ROS 2 – Robotic Nervous System",
+    "permalink": "/ur/docs/ros2-middleware"
+  }
+}

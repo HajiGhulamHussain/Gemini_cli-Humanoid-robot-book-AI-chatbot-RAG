@@ -1,0 +1,20 @@
+{
+  "id": "vision-language-action",
+  "title": "Vision-Language-Action in Humanoid Robotics",
+  "description": "This chapter delves into the exciting convergence of Vision, Language, and Action (VLA) in the realm of humanoid robotics. As robots become more sophisticated, their ability to understand complex human commands, interpret visual information, and execute intelligent actions in the physical world is paramount. Here, students will explore how to integrate Large Language Models (LLMs) for cognitive planning, voice recognition for natural human-robot interaction, and advanced perception systems to enable seamless control of humanoid robots. We will break down key modules, from converting voice commands into actionable robot instructions to developing multi-modal perception pipelines and culminate with a capstone project demonstrating autonomous humanoid control via VLA principles.",
+  "source": "@site/docs/vision-language-action.md",
+  "sourceDirName": ".",
+  "slug": "/vision-language-action",
+  "permalink": "/docs/vision-language-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/vision-language-action.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2: ROS 2 – The Robotic Nervous System",
+    "permalink": "/docs/ros2-middleware"
+  }
+}

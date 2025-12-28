@@ -1,0 +1,24 @@
+{
+  "id": "isaac-sim-synthetic-data",
+  "title": "Chapter 3: NVIDIA Isaac Sim & Synthetic Data",
+  "description": "In the rapidly evolving landscape of AI and robotics, the demand for vast, diverse, and perfectly annotated datasets is insatiable. However, collecting and labeling real-world data is often prohibitively expensive, time-consuming, and fraught with safety concerns, especially for complex robotic systems. This challenge has propelled the emergence of photorealistic simulation and synthetic data generation as indispensable tools. NVIDIA Isaac Sim, built on the Omniverse platform, stands at the forefront of this revolution, offering a powerful environment for creating, testing, and training AI models in a safe, scalable, and reproducible virtual world.",
+  "source": "@site/docs/isaac-sim-synthetic-data.md",
+  "sourceDirName": ".",
+  "slug": "/isaac-sim-synthetic-data",
+  "permalink": "/docs/isaac-sim-synthetic-data",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/isaac-sim-synthetic-data.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Physical AI & Embodied Intelligence",
+    "permalink": "/docs/physical-ai-intro/"
+  },
+  "next": {
+    "title": "Chapter 2: ROS 2 – The Robotic Nervous System",
+    "permalink": "/docs/ros2-middleware"
+  }
+}

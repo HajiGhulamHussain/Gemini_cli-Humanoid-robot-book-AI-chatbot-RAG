@@ -1,0 +1,24 @@
+{
+  "id": "physical-ai-intro/ch01-what-is-physical-ai",
+  "title": "Chapter 1.1: What is Physical AI?",
+  "description": "Physical AI, artificial intelligence, robotics, aur embodied systems ke intersection par aik dilchasp aur tezi se ubharta hua shobah hai. Purely software-based AI ke bar-khilaf, jo virtual environments ya abstract data par kaam karta hai, Physical AI un intelligent agents par tawajjo deta hai jo physical body ke zariye haqeeqi dunya mein wajood rakhte hain aur interact karte hain. Yeh embodiment AI ko apne mahol se sensory input istemal karne aur aise actions karne ki ijazat deta hai jin ke wazeh asraat hotay hain. Shabash",
+  "source": "@site/i18n/ur/docusaurus-plugin-content-docs/current/01-physical-ai-intro/ch01-what-is-physical-ai.md",
+  "sourceDirName": "01-physical-ai-intro",
+  "slug": "/physical-ai-intro/ch01-what-is-physical-ai",
+  "permalink": "/ur/docs/physical-ai-intro/ch01-what-is-physical-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/01-physical-ai-intro/ch01-what-is-physical-ai.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 1: Physical AI & Embodied Intelligence",
+    "permalink": "/ur/docs/physical-ai-intro"
+  },
+  "next": {
+    "title": "Chapter 1.2: Embodied Intelligence",
+    "permalink": "/ur/docs/physical-ai-intro/ch02-embodied-intelligence"
+  }
+}

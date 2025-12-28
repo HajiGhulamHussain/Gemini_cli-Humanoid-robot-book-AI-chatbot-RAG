@@ -1,0 +1,24 @@
+{
+  "id": "ros2-middleware",
+  "title": "Chapter 2: ROS 2 – The Robotic Nervous System",
+  "description": "Robots are complex systems, often comprising numerous sensors, actuators, and software modules that need to communicate and operate in a coordinated fashion. The Robot Operating System 2 (ROS 2) emerges as a critical middleware, functioning as the \"nervous system\" that orchestrates this complexity. It provides a flexible framework for writing robotic software, enabling modularity, reusability, and robust communication among disparate components.",
+  "source": "@site/docs/ros2-middleware.md",
+  "sourceDirName": ".",
+  "slug": "/ros2-middleware",
+  "permalink": "/docs/ros2-middleware",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/ros2-middleware.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 3: NVIDIA Isaac Sim & Synthetic Data",
+    "permalink": "/docs/isaac-sim-synthetic-data"
+  },
+  "next": {
+    "title": "Vision-Language-Action in Humanoid Robotics",
+    "permalink": "/docs/vision-language-action"
+  }
+}

@@ -1,0 +1,7 @@
+# Ignore generated files and dependencies
+node_modules/
+build/
+dist/
+.docusaurus/
+.env*
+*.log

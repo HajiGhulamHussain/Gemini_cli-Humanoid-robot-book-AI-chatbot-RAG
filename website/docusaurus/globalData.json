@@ -1,0 +1,68 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "physical-ai-intro/ch01-what-is-physical-ai",
+          "docs": [
+            {
+              "id": "isaac-sim-synthetic-data",
+              "path": "/docs/isaac-sim-synthetic-data",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-intro/ch01-what-is-physical-ai",
+              "path": "/docs/physical-ai-intro/ch01-what-is-physical-ai",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-intro/ch02-embodied-intelligence",
+              "path": "/docs/physical-ai-intro/ch02-embodied-intelligence",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-intro/ch03-humanoids-overview",
+              "path": "/docs/physical-ai-intro/ch03-humanoids-overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-intro/index",
+              "path": "/docs/physical-ai-intro/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ros2-middleware",
+              "path": "/docs/ros2-middleware",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action",
+              "path": "/docs/vision-language-action",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/physical-ai-intro",
+              "path": "/docs/physical-ai-intro",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/physical-ai-intro",
+                "label": "Chapter 1: Physical AI & Embodied Intelligence"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}
